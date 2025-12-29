@@ -1,9 +1,13 @@
-@import '_reset.scss';
-
 body {
-    padding: 8px;
+    background-color: white;
 }
 
-div {
-    display: grid;
+header {
+    background-color: #2B6EDA;
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    padding: 5px;
+    text-align: left;
+    color: white;
 }
