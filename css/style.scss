@@ -1,7 +1,11 @@
 /* Global Styles */
 body {
     background-color: white;
-    padding-top: 100px; 
+    padding-top: 100px;
+    background-image: url('/img/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 /* Header Styles */
@@ -10,7 +14,7 @@ header {
     font-family: "Bagel Fat One", system-ui;
     font-weight: 400;
     font-style: normal;
-    font-size: 26px;
+    font-size: 30px;
     position: fixed;
     top: 0;
     left: 0;
@@ -22,17 +26,32 @@ header {
     align-items: center;
     justify-content: space-between;
     box-sizing: border-box;
-    height: 48px;
+    height: 40px;
     padding: 0 2rem;
 }
 
 /* Title Styles */
-h2, h3 {
+h2, {
     font-family: "Oi", serif;
     font-weight: 400;
     font-style: normal;
+    font-size: 5rem;
+    margin-bottom: 0.0em;
 }
-
+h3 {
+    font-family: "Oi", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.5rem;
+}
+.news-date {
+  font-family: "Bagel Fat One", system-ui;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  margin-top: 0.5em;
+  margin-bottom: 0.2em;
+  text-transform: uppercase;
+}
 h4 {
   font-family: "Lilita One", sans-serif;
   font-weight: 400;
@@ -40,7 +59,12 @@ h4 {
   font-weight: bold;
   text-transform: uppercase;
 }
-
+p {
+  font-family: "Fira Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
 /* BLUE: Sips Title Specific Style */
 .sips-title {
     color: #2B6EDA;
@@ -48,7 +72,6 @@ h4 {
 .menu_1 {
     color: #2B6EDA;
 }
-
 /* BROWN: Grub Title Specific Style */
 .grub-title {
     color: #422B2B;
@@ -56,7 +79,6 @@ h4 {
 .menu_2 {
     color: #422B2B;
 }
-
 /* PINK: News Title Specific Style */
 .news-title {
     color: #F79EB0;
@@ -89,6 +111,7 @@ h4 {
     border-radius: 2px;
     transition: 0.3s;
 }
+
 /* Overlay Menu Styles */
 .overlay-menu {
     position: fixed;
@@ -119,7 +142,7 @@ h4 {
 }
 .overlay-menu a {
     color: #422B2B;
-    font-size: 2rem;
+    font-size: 4rem;
     text-decoration: none;
     font-family: "Bagel Fat One", system-ui;
     letter-spacing: 2px;
@@ -141,10 +164,9 @@ h4 {
 }
 
 /* Main Grid Layout */
-
 .main-grid {
     display: grid;
-    grid-template-columns: 1.6fr 1.6fr 1.2fr 1.4fr;
+        grid-template-columns: repeat(12, 1fr);
     grid-template-rows: auto auto;
     gap: 2rem;
     padding: 2rem;
@@ -152,8 +174,12 @@ h4 {
 
 .sips-section    { grid-column: 1; grid-row: 1; }
 .grub-section    { grid-column: 2; grid-row: 1; }
-.news-section    { grid-column: 3; grid-row: 1; }
-.contact-section { grid-column: 3 / span 2; grid-row: 2; }
+    .news-section    { grid-column: 3; grid-row: 1; }
+    .contact-section { grid-column: 3 / span 2; grid-row: 2; }
+    .sips-section    { grid-column: 1 / span 4; grid-row: 1; }
+    .grub-section    { grid-column: 5 / span 4; grid-row: 1; }
+    .news-section    { grid-column: 9 / span 4; grid-row: 1; }
+    .contact-section { grid-column: 9 / span 4; grid-row: 2; }
 
 .sips-inner-grid {
     display: grid;
