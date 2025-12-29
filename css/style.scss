@@ -10,7 +10,7 @@ header {
     font-family: "Bagel Fat One", system-ui;
     font-weight: 400;
     font-style: normal;
-    padding: 5px;
+    font-size: 26px;
     position: fixed;
     top: 0;
     left: 0;
@@ -22,6 +22,8 @@ header {
     align-items: center;
     justify-content: space-between;
     box-sizing: border-box;
+    height: 48px;
+    padding: 0 2rem;
 }
 
 /* Title Styles */
@@ -137,4 +139,30 @@ h4 {
     color: white;
     cursor: pointer;
     z-index: 1100;
+}
+
+/* Main Grid Layout */
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1.6fr 1.6fr 1.2fr 1.4fr;
+    grid-template-rows: auto auto;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.sips-section    { grid-column: 1; grid-row: 1; }
+.grub-section    { grid-column: 2; grid-row: 1; }
+.news-section    { grid-column: 3; grid-row: 1; }
+.contact-section { grid-column: 3 / span 2; grid-row: 2; }
+
+.sips-inner-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+.grub-inner-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
 }
