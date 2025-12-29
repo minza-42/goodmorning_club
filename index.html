@@ -19,9 +19,9 @@
 
     <link rel="manifest" href="site.webmanifest" />
     <meta name="theme-color" content="#fafafa" />
-    <!-- Google Fonts: Bagel Fat One -->
+    <!-- Google Fonts: Bagel Fat One & Oi -->
     <link
-      href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Oi&display=swap"
       rel="stylesheet"
     />
   </head>
@@ -29,11 +29,26 @@
   <body>
     <header>
       <h1>Good Morning Club</h1>
+      <button class="menu-icon" aria-label="Meny" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="overlay-menu" id="overlayMenu">
+        <button class="close-menu" id="closeMenuBtn" aria-label="Stäng meny">
+          &times;
+        </button>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
     </header>
     <main>
-      <h2>Sips</h2>
+      <h2 class="sips-title">Sips</h2>
 
-      <h3>Coffee</h3>
+      <h3 class="menu_1">Coffee</h3>
       <h4>Espresso</h4>
       <h4>Flat White</h4>
       <h4>Macchiato</h4>
@@ -44,19 +59,19 @@
       <h4>Filter</h4>
       <h4>Latte</h4>
 
-      <h3>Special Coffee</h3>
+      <h3 class="menu_1">Special Coffee</h3>
       <h4>Vietnames drip</h4>
       <h4>Coconut Coffee</h4>
       <h4>Sunrise Brew</h4>
       <h4>Cold Brew</h4>
 
-      <h3>Iced Coffee</h3>
+      <h3 class="menu_1">Iced Coffee</h3>
       <h4>Iced Black</h4>
       <h4>Iced Espresso</h4>
       <h4>Iced Filter</h4>
       <h4>Iced Latte</h4>
 
-      <h3>Non-Coffee</h3>
+      <h3 class="menu_1">Non-Coffee</h3>
       <h4>Kombucha</h4>
       <h4>Soft Drink</h4>
       <h4>Iced Matcha</h4>
@@ -74,15 +89,14 @@
       <h4>Matcha</h4>
       <h4>Oat Milk</h4>
 
-      <h3>Add ons</h3>
+      <h3 class="menu_1">Add ons</h3>
       <h4>Almond Milk</h4>
       <h4>Coconut Milk</h4>
       <h4>Extra Shot</h4>
       <h4>Decaf</h4>
 
-      <h2>Grub</h2>
-      <h3>Savory Brekkie</h3>
-
+      <h2 class="grub-title">Grub</h2>
+      <h3 class="menu_2">Savory Breakkie</h3>
       <h4>Shakshuka</h4>
       <p>
         Two poached eggs in a pan with tomato, peppers, and onions. Sourdough
@@ -101,7 +115,7 @@
       <h4>Salmon Bagel</h4>
       <p>Salmon on sourdough bread with cream cheese and dill.</p>
 
-      <h3>Sweet Breakkie</h3>
+      <h3 class="menu_2">Sweet Breakkie</h3>
       <h4>Acai Bowl</h4>
       <p>
         Acai sorbet blended with banana, topped with cocount and homemade
@@ -121,7 +135,7 @@
         Two slices of buttery brioche bread with cinnamon suger and maple syrup.
       </p>
 
-      <h3>Baked Goods</h3>
+      <h3 class="menu_2">Baked Goods</h3>
       <h4>Donut</h4>
       <h4>Cronut</h4>
       <h4>Croissant</h4>
@@ -132,7 +146,7 @@
       <h4>Carrot Cake (V)</h4>
       <h4>Cheese Cake</h4>
 
-      <h3>Add ons</h3>
+      <h3 class="menu_2">Add ons</h3>
       <h4>Salmon</h4>
       <h4>Egg of Choice</h4>
       <h4>Ice Cream Scoop</h4>
@@ -143,15 +157,34 @@
       <h4>Cheese (V)</h4>
       <h4>Apple Slices</h4>
 
-      <h2>News</h2>
+      <h2 class="news-title">News</h2>
       <h3>2025-Dec-24 XMAS DEAL</h3>
       <p>
         We're open on Christmas Eve! Pop in for a fresh breakfast to get you all
         calm and demure for tha in
       </p>
-      <h2>Contact</h2>
+      <h3>2025-NOV-20 Sunshine on the menu</h3>
+      <p>
+        We've added an Acai Bowl to the breakfast menu to keep your energy
+        levels up throughout the gloomy darkness.
+      </p>
+
+      <h3>2025-oct-30 Pumpkin Spice Latte Weekend</h3>
+      <p>
+        Only this weekend, on the menu - our very own pumpkin spice blend!
+        Available with oat, almond and cow's milk!
+      </p>
+
+      <h3>2025-Sep-01 Carrot Cake Bonanza</h3>
+      <p>
+        Our carrot cake recipe is now renewed and better than ever. Pop in for a
+        slice. All organic, of course!
+      </p>
+
+      <h2 class="contact-title">Contact</h2>
     </main>
     <footer>Open Daily 8.00 -> 15.00</footer>
     <script src="js/app.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

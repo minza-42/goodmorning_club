@@ -1,13 +1,140 @@
+/* Global Styles */
 body {
     background-color: white;
+    padding-top: 100px; 
 }
 
+/* Header Styles */
 header {
     background-color: #2B6EDA;
-    font-family: "Bagel Fat One", system-ui;;
+    font-family: "Bagel Fat One", system-ui;
     font-weight: 400;
     font-style: normal;
     padding: 5px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    z-index: 2000;
     text-align: left;
     color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+/* Title Styles */
+h2, h3{
+    font-family: "Oi", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: uppercase;
+}
+
+h4 {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* BLUE: Sips Title Specific Style */
+.sips-title {
+    color: #2B6EDA;
+}
+.menu_1 {
+    color: #2B6EDA;
+}
+
+/* BROWN: Grub Title Specific Style */
+.grub-title {
+    color: #422B2B;
+}
+.menu_2 {
+    color: #422B2B;
+}
+
+/* PINK: News Title Specific Style */
+.news-title {
+    color: #F79EB0;
+}
+
+.contact-title {
+    color:#FFB205;
+}
+
+
+/* Menu Icon Styles */
+.menu-icon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    gap: 6px;
+    margin-left: auto;
+}
+.menu-icon span {
+    display: block;
+    width: 28px;
+    height: 4px;
+    background: white;
+    border-radius: 2px;
+    transition: 0.3s;
+}
+/* Overlay Menu Styles */
+.overlay-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #FFB205;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 900;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+.overlay-menu.open {
+    opacity: 1;
+    pointer-events: auto;
+}
+.overlay-menu ul {
+    list-style: none;
+    padding: 0;
+}
+.overlay-menu li {
+    margin: 1.5rem 0;
+}
+.overlay-menu a {
+    color: #422B2B;
+    font-size: 2rem;
+    text-decoration: none;
+    font-family: "Bagel Fat One", system-ui;
+    letter-spacing: 2px;
+    transition: color 0.2s;
+}
+.overlay-menu a:hover {
+    color: #ffd700;
+}
+.close-menu {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: white;
+    cursor: pointer;
+    z-index: 1100;
 }
