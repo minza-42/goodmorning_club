@@ -1,7 +1,7 @@
 /* Global Styles */
 body {
     background-color: white;
-    padding-top: 100px;
+    padding-top: 45px;
     background-image: url('/img/background.jpg');
     background-size: cover;
     background-position: center;
@@ -31,32 +31,35 @@ header {
 }
 
 /* Title Styles */
+h1 {
+    font-family: "Bagel Fat One", system-ui;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 5rem;
+    color: white;
+    margin: 0;
+}
 h2 {
     font-family: "Oi", serif;
     font-weight: 400;
     font-style: normal;
-    font-size: 5rem;
-    margin-bottom: 0.0em;
+    font-size: 4rem;
+    margin-top: 0.05em;
+    margin-bottom: 0.2em;
 }
 h3 {
     font-family: "Oi", serif;
     font-weight: 400;
     font-style: normal;
     font-size: 1.5rem;
-}
-.news-date {
-  font-family: "Bagel Fat One", system-ui;
-  font-size: 1.1rem;
-  letter-spacing: 1px;
-  margin-top: 0.5em;
-  margin-bottom: 0.2em;
-  text-transform: uppercase;
+    margin-top: 0.2em;
+    margin-bottom: 0.1em;
 }
 h4 {
-  font-family: "Lilita One", sans-serif;
-  font-weight: 400;
-  font-style: normal;
-  text-transform: uppercase;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-transform: uppercase;
 }
 p {
   font-family: "Fira Code", monospace;
@@ -86,7 +89,14 @@ p {
 .contact-title {
     color:#FFB205;
 }
-
+.news-date {
+  font-family: "Bagel Fat One", system-ui;
+  font-size: 1.1rem;
+  letter-spacing: 1px;
+  margin-top: 0.5em;
+  margin-bottom: 0.2em;
+  text-transform: uppercase;
+}
 
 /* Menu Icon Styles */
 .menu-icon {
@@ -104,11 +114,11 @@ p {
 }
 .menu-icon span {
     display: block;
-    width: 28px;
-    height: 4px;
+    width: 45px;
+    height: 3px;
     background: white;
     border-radius: 2px;
-    transition: 0.3s;
+    transition: 0.4s;
 }
 
 /* Overlay Menu Styles */
