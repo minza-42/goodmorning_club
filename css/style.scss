@@ -1,4 +1,4 @@
-/* Global Styles */
+/*---------Global Styles---------*/
 body {
     background-color: white;
     padding-top: 45px;
@@ -8,44 +8,47 @@ body {
     background-repeat: no-repeat;
 }
 
-/* Header Styles */
+/*---------Header Styles---------*/
 header {
-    background-color: #2B6EDA;
-    font-family: "Bagel Fat One", system-ui;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 30px;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    z-index: 2000;
-    text-align: left;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-sizing: border-box;
-    height: 40px;
-    padding: 0 2rem;
+  background-color: #2B6EDA;
+  font-family: "Bagel Fat One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 30px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  z-index: 2000;
+  text-align: left;
+  color: white;
+  display: flex;
+  align-items: flex-end; 
+  justify-content: space-between;
+  box-sizing: border-box;
+  box-shadow: 0 16px 0 0 #fff;
+  height: 90px;
+  padding: 0 2rem;
 }
 
-/* Title Styles */
+/*---------Title Styles---------*/
 h1 {
-    font-family: "Bagel Fat One", system-ui;
-    font-weight: 200;
-    font-style: normal;
-    font-size: 5rem;
-    color: white;
-    margin: 0;
+  font-family: "Bagel Fat One", system-ui;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 5rem;
+  color: white;
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
 }
+
 h2 {
     font-family: "Oi", serif;
     font-weight: 400;
     font-style: normal;
     font-size: 4rem;
-    margin-top: 0.05em;
-    margin-bottom: 0.2em;
+    margin-bottom: 0;
 }
 h3 {
     font-family: "Oi", serif;
@@ -66,22 +69,31 @@ p {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
+  font-size: 0.8rem;
 }
-/* BLUE: Sips Title Specific Style */
+/*---------BLUE: Sips Title Specific Style---------*/
 .sips-title {
     color: #2B6EDA;
 }
 .menu_1 {
     color: #2B6EDA;
 }
-/* BROWN: Grub Title Specific Style */
+/*---------BROWN: Grub Title Specific Style---------*/
 .grub-title {
     color: #422B2B;
+    margin-bottom: 0.2em; /* Reduce space below grub title */
+}
+/* Reduce space between h4 and p in grub-section */
+.grub-section h4 + p {
+    margin-top: -0.8em !important;
+}
+.grub-title + p {
+    margin-top: 0.2em !important; /* Reduce space above p after grub title, override if needed */
 }
 .menu_2 {
     color: #422B2B;
 }
-/* PINK: News Title Specific Style */
+/*---------PINK: News Title Specific Style---------*/
 .news-title {
     color: #F79EB0;
 }
@@ -98,19 +110,22 @@ p {
   text-transform: uppercase;
 }
 
-/* Menu Icon Styles */
+/*---------Menu Icon Styles---------*/
 .menu-icon {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    width: 40px;
-    height: 40px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    gap: 6px;
-    margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  gap: 5px;
+  margin-left: auto;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  padding: 0;
 }
 .menu-icon span {
     display: block;
@@ -121,7 +136,7 @@ p {
     transition: 0.4s;
 }
 
-/* Overlay Menu Styles */
+/*---------Overlay Menu Styles---------*/
 .overlay-menu {
     position: fixed;
     top: 0;
@@ -172,16 +187,21 @@ p {
     z-index: 1100;
 }
 
-/* Main Grid Layout */
-.main-grid {
-    display: grid;
-        grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: auto auto;
-    gap: 2rem;
-    padding: 2rem;
+/*---------Center coffee img Style---------*/
+.center-img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-.sips-section    { grid-column: 1; grid-row: 1; }
+/*---------Main Grid Layout---------*/
+.main-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto auto;
+    gap: 2rem;
+    padding-top: 0rem;
+}
 .grub-section    { grid-column: 2; grid-row: 1; }
     .news-section    { grid-column: 3; grid-row: 1; }
     .contact-section { grid-column: 3 / span 2; grid-row: 2; }
@@ -199,4 +219,28 @@ p {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 1rem;
+}
+
+/*---------Border Styles---------*/
+.sips-section {
+    grid-column: 1 / span 4;
+    grid-row: 1;
+    border-top: 4px solid #2B6EDA;
+    border-right: 4px solid #2B6EDA;
+    padding: 2rem;
+}
+.grub-section {
+    border-top: 4px #422B2B;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+.news-section {
+    border-top: 4px solid #F79EB0;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+.contact-section{
+    border-bottom: 4px solid #FFB205;
+    padding: 2rem;
+    box-sizing: border-box;
 }
