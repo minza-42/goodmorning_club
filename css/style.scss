@@ -59,11 +59,22 @@ h3 {
     margin-bottom: 0.1em;
 }
 p {
-    font-family: "Fira Code", monospace;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 0.8rem;
+  font-family: "Fira Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 0.8rem;
+}
+.grub-section p {
+  font-family: "Fira Code", monospace !important;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  text-transform: none;
+  text-align: left;
+  font-size: 1rem;
+  margin: 0.5em 0;
+  color: #333;
+  font-size: small;
 }
 
 /* Tabell-styling för menyer */
@@ -78,18 +89,14 @@ td {
 td:first-child {
     text-align: left;
     letter-spacing: 0.5px;
+    text-transform: uppercase;
 }
 td:last-child {
     text-align: right;
     min-width: 60px;
 }
-p {
-  font-family: "Fira Code", monospace;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 0.8rem;
-}
+
+
 /*---------BLUE: Sips Title Specific Style---------*/
 .sips-title {
     color: #2B6EDA;
@@ -131,37 +138,67 @@ p {
 
 /*---------Menu Icon Styles---------*/
 .menu-icon {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  width: 48px;
-  height: 48px;
-  background: none;
-  border: none;
-  cursor: pointer;
-  gap: 5px;
-  margin-left: auto;
-  margin-top: 8px;
-  margin-bottom: 8px;
-  padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    gap: 5px;
+    margin-left: auto;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    padding: 0;
+    position: relative;
 }
-.menu-icon span {
-    display: block;
-    width: 45px;
-    height: 3px;
-    background: white;
-    border-radius: 2px;
-    transition: 0.4s;
+.menu-icon-bar {
+        display: block;
+        width: 45px;
+        height: 3px;
+        background: white;
+        border-radius: 2px;
+        transition: 0.4s;
 }
+/* Menu X Styles */
+.menu-x {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 48px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: none;
+        pointer-events: none;
+        user-select: none;
+    }
+    .menu-x-bar {
+        position: absolute;
+        width: 36px;
+        height: 3px;
+        background: white;
+        border-radius: 2px;
+        left: 6px;
+        top: 22px;
+    }
+    .menu-x-bar1 {
+        transform: rotate(45deg);
+    }
+    .menu-x-bar2 {
+        transform: rotate(-45deg);
+    }
 
 /*---------Overlay Menu Styles---------*/
 .overlay-menu {
     position: fixed;
-    top: 0;
+    top: 90px;
     left: 0;
     width: 100vw;
-    height: 100vh;
+    height: calc(100vh - 90px);
     background: #FFB205;
     display: flex;
     flex-direction: column;
@@ -182,6 +219,9 @@ p {
 }
 .overlay-menu li {
     margin: 1.5rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .overlay-menu a {
     color: #422B2B;
@@ -190,6 +230,10 @@ p {
     font-family: "Bagel Fat One", system-ui;
     letter-spacing: 2px;
     transition: color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
 }
 .overlay-menu a:hover {
     color: #ffd700;
