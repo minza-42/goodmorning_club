@@ -58,11 +58,30 @@ h3 {
     margin-top: 0.2em;
     margin-bottom: 0.1em;
 }
-h4 {
+p {
+    font-family: "Fira Code", monospace;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 0.8rem;
+}
+
+/* Tabell-styling för menyer */
+td {
     font-family: "Lilita One", sans-serif;
     font-weight: 400;
     font-style: normal;
-    text-transform: uppercase;
+    padding: 0.2em 0.5em;
+    font-size: 1.1rem;
+    border: none;
+}
+td:first-child {
+    text-align: left;
+    letter-spacing: 0.5px;
+}
+td:last-child {
+    text-align: right;
+    min-width: 60px;
 }
 p {
   font-family: "Fira Code", monospace;
@@ -192,6 +211,8 @@ p {
   display: block;
   margin-left: auto;
   margin-right: auto;
+  width: 55px;
+  height: 55px;
 }
 
 /*---------Main Grid Layout---------*/
