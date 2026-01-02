@@ -76,7 +76,16 @@ p {
   color: #333;
   font-size: small;
 }
+footer {
+  font-family: "Fira Code", monospace;
+  font-size: 0.9rem;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+  border-top: 4px solid #2B6EDA;
+}
 
+/*---------Menu Text Colors---------*/
 .menu-name.yellow { color: #FFB205; }
 .menu-price.yellow { color: #FFB205; }
 
@@ -88,9 +97,9 @@ td {
     font-family: "Lilita One", sans-serif;
     font-weight: 400;
     font-style: normal;
-    padding: 0.2em 0.5em;
+    padding: 0.4em 0.5em;
     font-size: 1rem;
-    border: none;
+    border: 2B6EDA solid 0px;
 }
 td:first-child {
     text-align: left;
@@ -266,10 +275,6 @@ td:last-child {
 }
 
 /*---------Main Grid Layout---------*/
-
-/*---------Main Grid Layout---------*/
-
-/*---------Main Grid Layout---------*/
 .main-grid {
     display: grid;
     grid-template-columns: repeat(12, 1fr);
@@ -286,18 +291,18 @@ td:last-child {
 .sips-inner-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1rem;
+    gap: 0rem;
 }
 .grub-inner-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1rem;
+    gap: 0rem;
 }
 
 /*---------Border Styles---------*/
 
 .sips-section {
-    border-right: 4px solid #2B6EDA;
+    border-right: 3px solid #2B6EDA;
     padding: 2rem;
     margin-top: 1.5rem;
 }
@@ -312,22 +317,22 @@ td:last-child {
     margin-top: 1.5rem;
 }
 .sips-section h3 {
-    border-top: 4px solid #2B6EDA;
+    border-top: 3px solid #2B6EDA;
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
 .grub-section h3 {
-    border-top: 4px solid #422B2B;
+    border-top: 3px solid #422B2B;
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
 .news-section h3:first-of-type {
-    border-top: 4px solid #F79EB0;
+    border-top: 3px solid #F79EB0;
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
 .contact-section{
-    border-bottom: 4px solid #FFB205;
+    border-bottom: 3px solid #FFB205;
     padding: 2rem;
     box-sizing: border-box;
     margin-top: 1.5rem;
