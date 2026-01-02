@@ -179,7 +179,7 @@ td:last-child {
 }
 /* Menu X Styles */
 .menu-x {
-        position: absolute;
+            .contact-section { grid-column: 9 / span 4; grid-row: 3; }
         left: 0;
         top: 0;
         width: 48px;
@@ -286,7 +286,7 @@ td:last-child {
 .sips-section    { grid-column: 1 / span 4; grid-row: 1; }
 .grub-section    { grid-column: 5 / span 4; grid-row: 1; }
 .news-section    { grid-column: 9 / span 4; grid-row: 1; }
-.contact-section { grid-column: 9 / span 4; grid-row: 2; margin-top: 0; }
+.contact-section { grid-column: 9 / span 4; grid-row: 1; }
 
 .sips-inner-grid {
     display: grid;
@@ -331,9 +331,9 @@ td:last-child {
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
-.contact-section{
-    border-bottom: 3px solid #FFB205;
-    padding: 2rem;
-    box-sizing: border-box;
-    margin-top: 1.5rem;
+.contact-title {
+    color: #FFB205;
+    border-top: 3px solid #FFB205;
+    
+    
 }
