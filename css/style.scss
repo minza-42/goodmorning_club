@@ -76,6 +76,8 @@ p {
   color: #333;
   font-size: small;
 }
+
+/*---------Footer Styles---------*/
 footer {
   font-family: "Fira Code", monospace;
   font-size: 0.9rem;
@@ -83,6 +85,11 @@ footer {
   padding: 1rem;
   margin-top: 2rem;
   border-top: 4px solid #2B6EDA;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 2em 1em;
+  gap: 2em;
 }
 
 /*---------Menu Text Colors---------*/
