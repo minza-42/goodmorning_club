@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
-  const menuBtn = document.getElementById("menuBtn");
-  const overlayMenu = document.getElementById("overlayMenu");
+  const menuBtn = document.getElementById("menuButton");
+  const overlayMenu = document.getElementById("mainNav");
   const menuBars = menuBtn.querySelectorAll(".menu-icon-bar");
   const menuX = menuBtn.querySelector(".menu-x");
 
