@@ -1,3 +1,21 @@
+/* Responsiv grid: stapla sektioner på små skärmar */
+@media (max-width: 900px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto auto;
+    }
+    .sips-section,
+    .grub-section,
+    .news-section,
+    .contact-section {
+        grid-column: 1 / -1 !important;
+        grid-row: auto !important;
+        margin-top: 1.5rem;
+    }
+    .contact-section {
+        margin-top: 0;
+    }
+}
 /*---------Global Styles---------*/
 body {
     background-color: white;
@@ -318,20 +336,17 @@ td:last-child {
     padding-top: 0rem;
 }
 /*---------Grid Area Assignments---------*/
-.sips-section    { grid-column: 1 / span 4; grid-row: 1; }
-.grub-section    { grid-column: 5 / span 4; grid-row: 1; }
+.sips-section    { grid-column: 1 / span 3; grid-row: 1; }
+.grub-section    { grid-column: 4 / span 5; grid-row: 1; }
 .news-section    { grid-column: 9 / span 4; grid-row: 1; }
-.contact-section { grid-column: 9 / span 4; grid-row: 1; }
+.contact-section { grid-column: 1 / span 12; grid-row: 2; margin-top: 0; }
 
-.sips-inner-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0rem;
-}
+/*---------Inner grids for sections---------*/
+.sips-inner-grid,
 .grub-inner-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 0rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
 }
 
 /*---------Border Styles---------*/
@@ -369,6 +384,69 @@ td:last-child {
 .contact-title {
     color: #FFB205;
     border-top: 3px solid #FFB205;
-    
-    
+}
+
+/*---------Contact Form Styles---------*/
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2em;
+    margin-top: 1.5em;
+    max-width: 400px;
+}
+.form-group {
+    position: relative;
+    margin-bottom: 1.5em;
+}
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 1.2em 0.8em 0.5em 0.8em;
+    font-size: 1em;
+    border: 2px solid #2B6EDA;
+    border-radius: 6px;
+    background: #fff;
+    outline: none;
+    font-family: "Fira Code", monospace;
+    transition: border-color 0.2s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #FFB205;
+}
+.contact-form label {
+    position: absolute;
+    left: 0.9em;
+    top: 1.2em;
+    color: #888;
+    font-size: 1em;
+    pointer-events: none;
+    background: #fff;
+    padding: 0 0.2em;
+    transition: all 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+.contact-form input:focus + label,
+.contact-form input:not(:placeholder-shown) + label,
+.contact-form textarea:focus + label,
+.contact-form textarea:not(:placeholder-shown) + label {
+    top: -0.7em;
+    left: 0.7em;
+    font-size: 0.8em;
+    color: #2B6EDA;
+    background: #fff;
+}
+.send-btn {
+    background: #2B6EDA;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0.7em 2em;
+    font-size: 1.1em;
+    font-family: "Bagel Fat One", system-ui;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.send-btn:hover {
+    background: #FFB205;
+    color: #422B2B;
 }
