@@ -453,22 +453,22 @@
       <div class="news-section">
         <h2 class="news-title">News</h2>
         <div>
-          <h3 class="news-date">2025-Dec-24 XMAS DEAL</h3>
+          <h3 class="news-date">2025-Dec-24 XMAS DEALS</h3>
           <p>
             We’re open on Christmas Eve! Pop in for a fresh breakfast to get you
             all calm and demure for the in-laws lunch :)
           </p>
-          <h3 class="news-date">2025-NOV-20 Sunshine on the menu</h3>
+          <h3 class="news-date">2025-NOV-20 SUNSHINE ON THE MENU</h3>
           <p>
             We’ve added an Acai Bowl to the breakfast menu to keep your energy
             levels up throughout the gloomy darkness.
           </p>
-          <h3 class="news-date">2025-oct-30 Pumpkin Spice Latte Weekend</h3>
+          <h3 class="news-date">2025-OCT-30 PUMPKIN SPICE LATTE WEEKEND</h3>
           <p>
             Only this weekend, on the menu - our very own pumpkin spice blend!
             Available with oat, almond and cow’s milk!
           </p>
-          <h3 class="news-date">2025-Sep-01 Carrot Cake Bonanza</h3>
+          <h3 class="news-date">2025-SEP-01 CARROT CAKE BONANZA</h3>
           <p>
             Our carrot cake recipe is now renewed and better than ever. Pop in
             for a slice. All organic, of course!
@@ -476,37 +476,62 @@
         </div>
       </div>
       <div class="contact-section">
-        <h2 class="contact-title">Contact</h2>
-        <form class="contact-form" autocomplete="on">
-          <div class="form-group">
-            <label for="firstName">First name</label>
-            <input type="text" id="firstName" name="firstName" required />
+        <h2 class="contact-title">
+          Contact <img src="img/heart.svg" alt="Heart" class="contact-heart" />
+        </h2>
+        <form class="contact-form">
+          <div class="input-container">
+            <div class="form-group">
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="First name"
+              />
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="E-mail"
+              />
+            </div>
+
+            <div class="form-group">
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Message"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="send-btn">SEND</button>
           </div>
-          <div class="form-group">
-            <label for="email">E-mail</label>
-            <input type="email" id="email" name="email" required />
+
+          <div class="radio-wrapper">
+            <div class="radio-group">
+              <label class="radio-item">
+                <input type="radio" name="category" value="Sips" checked />
+                <span class="custom-radio"></span> Sips
+              </label>
+              <label class="radio-item">
+                <input type="radio" name="category" value="Grub" />
+                <span class="custom-radio"></span> Grub
+              </label>
+              <label class="radio-item">
+                <input type="radio" name="category" value="Other" />
+                <span class="custom-radio"></span> Other
+              </label>
+            </div>
+
+            <div class="extra-input-group">
+              <label>First name</label>
+              <input type="text" class="small-input" />
+            </div>
           </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="3" required></textarea>
-          </div>
-          <div class="form-group radio-group">
-            <input
-              type="radio"
-              id="sips"
-              name="category"
-              value="Sips"
-              checked
-            />
-            <label for="sips">Sips</label>
-            <br />
-            <input type="radio" id="grub" name="category" value="Grub" />
-            <label for="grub">Grub</label>
-            <br />
-            <input type="radio" id="other" name="category" value="Other" />
-            <label for="other">Other</label>
-          </div>
-          <button type="submit" class="send-btn">SEND</button>
         </form>
       </div>
     </main>
