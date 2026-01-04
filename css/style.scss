@@ -314,31 +314,32 @@ td:last-child {
 /*---------Main Grid Layout---------*/
 .main-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  grid-auto-rows: minmax(200px, auto); 
+  grid-template-columns: 1.2fr 1.2fr 1fr; 
+  grid-template-areas: 
+    "sips grub news"
+    "sips grub contact";
+  column-gap: 1rem;
+  row-gap: 2rem;
+  padding: 2rem 4rem;
   align-items: start;
-  gap: 2rem;
-  padding: 2rem;
 }
 
 /*---------Grid Area Assignments---------*/
-
-/* Grid placering enligt designen */
 .sips-section {
-  grid-column: 1 / 2;
+  grid-area: sips;
 }
 .grub-section {
-  grid-column: 2 / 3;
+  grid-area: grub;
 }
 .news-section {
-  grid-column: 3 / 4;
+  grid-area: news;
+  margin-bottom: 2rem;
 }
 .contact-section {
-  grid-column: 3 / 4;
+  grid-area: contact;
 }
 
 /*---------Inner grids for sections---------*/
-
 .sips-inner-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -355,7 +356,6 @@ td:last-child {
 .news-inner-grid {
   min-height: 300px;
 }
-
 
 /*---------Border Styles---------*/
 .sips-section h3 {
@@ -469,29 +469,53 @@ td:last-child {
 }
 
 /*---------Responsive Design---------*/
-@media (max-width: 900px) {
+/*---------Tablet Styles---------*/
+@media (max-width: 1000px) {
   .main-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+      "sips"
+      "grub"
+      "news"
+      "contact";
+    padding: 1.5rem;
+    gap: 3rem;
+  }
+  
+  .sips-inner-grid, 
+  .grub-inner-grid {
     grid-template-columns: 1fr;
   }
 
-  .sips-section,
-  .grub-section,
-  .news-section,
-  .contact-section {
-    grid-column: auto;
-    order: 2;
+  h2 {
+    font-size: 3.5rem;
+    margin-top: 1.5rem;
   }
 }
+/*---------Mobile Styles---------*/
 @media (max-width: 600px) {
   .contact-form input,
   .contact-form textarea {
     font-size: 0.9em;
     padding: 1em;
   }
+
   .radio-group input[type="radio"] {
-    width: 1em;
-    height: 1em;
+    width: 1.2em;
+    height: 1.2em;
+  }
+/
+  h1 {
+    font-size: 3rem;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5em;
+  }
+
+  .footer-right {
+    text-align: center;
   }
 }
-
-
