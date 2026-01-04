@@ -7,11 +7,20 @@
     <link rel="stylesheet" href="css/style.css" />
     <meta name="description" content="" />
 
-    <meta property="og:title" content="" />
-    <meta property="og:type" content="" />
-    <meta property="og:url" content="" />
-    <meta property="og:image" content="" />
-    <meta property="og:image:alt" content="" />
+    <meta
+      property="og:title"
+      content="Good Morning Club - Breakfast & Coffee"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://goodmorningclub.se" />
+    <meta
+      property="og:image"
+      content="https://goodmorningclub.se/img/og-image.jpg"
+    />
+    <meta
+      property="og:image:alt"
+      content="Coffee and breakfast menu at Good Morning Club"
+    />
 
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
@@ -31,7 +40,13 @@
   <body>
     <header>
       <h1>Good Morning Club</h1>
-      <button class="menu-icon" aria-label="Meny" id="menuButton">
+      <button
+        class="menu-icon"
+        aria-label="Meny"
+        id="menuButton"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
         <span class="menu-icon-bar"></span>
         <span class="menu-icon-bar"></span>
         <span class="menu-icon-bar"></span>
@@ -56,42 +71,44 @@
           <div class="sips-container coffee-container">
             <h3 class="menu_1">Coffee</h3>
             <table class="menu-table">
-              <tr>
-                <td>Espresso</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Flat White</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Macchiato</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Americano</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Cappuccino</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Cortado</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Piccolo</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Filter</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Latte</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Espresso</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Flat White</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Macchiato</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Americano</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Cappuccino</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Cortado</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Piccolo</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Filter</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Latte</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+              </tbody>
             </table>
             <img
               src="/img/coffee_cup.svg"
@@ -102,70 +119,72 @@
           <div class="sips-container non-coffee-container">
             <h3 class="menu_1">Non-Coffee</h3>
             <table class="menu-table">
-              <tr>
-                <td>Kombucha</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Soft Drink</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Iced Matcha</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Orange Juice</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Earl Grey Tea</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Hot Chocolate</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>English Breakfast Tea</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Iced Lemon Tea</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Golden Latte</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Apple Juice</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Still Water</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Chai Latte</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Lemon Tea</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Green Tea</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Matcha</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Oat Milk</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Kombucha</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Soft Drink</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Iced Matcha</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Orange Juice</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Earl Grey Tea</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Hot Chocolate</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>English Breakfast Tea</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Iced Lemon Tea</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Golden Latte</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Apple Juice</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Still Water</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Chai Latte</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Lemon Tea</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Green Tea</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Matcha</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Oat Milk</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+              </tbody>
             </table>
           </div>
           <!-- Nedre rad: Special Coffee & Iced Coffee och Add ons -->
@@ -173,65 +192,71 @@
             <div>
               <h3 class="menu_1">Special Coffee</h3>
               <table class="menu-table">
-                <tr>
-                  <td>Vietnamese Drip</td>
-                  <td>15 SEK</td>
-                </tr>
-                <tr>
-                  <td class="menu-name pink">Coconut Coffee</td>
-                  <td class="menu-price pink">15 SEK</td>
-                </tr>
-                <tr>
-                  <td class="menu-name yellow">Sunrise Brew</td>
-                  <td class="menu-price yellow">15 SEK</td>
-                </tr>
-                <tr>
-                  <td>Cold Brew</td>
-                  <td>15 SEK</td>
-                </tr>
+                <tbody>
+                  <tr>
+                    <td>Vietnamese Drip</td>
+                    <td>15 SEK</td>
+                  </tr>
+                  <tr>
+                    <td class="menu-name pink">Coconut Coffee</td>
+                    <td class="menu-price pink">15 SEK</td>
+                  </tr>
+                  <tr>
+                    <td class="menu-name yellow">Sunrise Brew</td>
+                    <td class="menu-price yellow">15 SEK</td>
+                  </tr>
+                  <tr>
+                    <td>Cold Brew</td>
+                    <td>15 SEK</td>
+                  </tr>
+                </tbody>
               </table>
             </div>
             <div>
               <h3 class="menu_1">Iced Coffee</h3>
               <table class="menu-table">
-                <tr>
-                  <td>Iced Black</td>
-                  <td>15 SEK</td>
-                </tr>
-                <tr>
-                  <td class="menu-name pink">Iced Espresso</td>
-                  <td class="menu-price pink">15 SEK</td>
-                </tr>
-                <tr>
-                  <td class="menu-name yellow">Iced Filter</td>
-                  <td class="menu-price yellow">15 SEK</td>
-                </tr>
-                <tr>
-                  <td>Iced Latte</td>
-                  <td>15 SEK</td>
-                </tr>
+                <tbody>
+                  <tr>
+                    <td>Iced Black</td>
+                    <td>15 SEK</td>
+                  </tr>
+                  <tr>
+                    <td class="menu-name pink">Iced Espresso</td>
+                    <td class="menu-price pink">15 SEK</td>
+                  </tr>
+                  <tr>
+                    <td class="menu-name yellow">Iced Filter</td>
+                    <td class="menu-price yellow">15 SEK</td>
+                  </tr>
+                  <tr>
+                    <td>Iced Latte</td>
+                    <td>15 SEK</td>
+                  </tr>
+                </tbody>
               </table>
             </div>
           </div>
           <div class="sips-container add-ons-container">
             <h3 class="menu_1">Add ons</h3>
             <table class="menu-table">
-              <tr>
-                <td>Almond Milk</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Coconut Milk</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Extra Shot</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Decaf</td>
-                <td>15 SEK</td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Almond Milk</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Coconut Milk</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Extra Shot</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Decaf</td>
+                  <td>15 SEK</td>
+                </tr>
+              </tbody>
             </table>
           </div>
         </div>
@@ -242,177 +267,185 @@
           <div>
             <h3 class="menu_2">Savory Breakkie</h3>
             <table class="menu-table">
-              <tr>
-                <td>Shakshuka</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>
-                    Two poached eggs in a pan with tomato, peppers, and onions.
-                    Sourdough bread.
-                  </p>
-                </td>
-              </tr>
-              <tr>
-                <td>Avocado Toast (V)</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>
-                    Avocado on sourdough bread with piri piri sauce. Spice it up
-                    with an add-on!
-                  </p>
-                </td>
-              </tr>
-              <tr>
-                <td>Eggs Benedict</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>Two poached eggs on toast topped with Hollandaise</p>
-                </td>
-              </tr>
-              <tr>
-                <td>Salmon Bagel</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>Salmon on sourdough bread with cream cheese and dill.</p>
-                </td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Shakshuka</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>
+                      Two poached eggs in a pan with tomato, peppers, and
+                      onions. Sourdough bread.
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Avocado Toast (V)</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>
+                      Avocado on sourdough bread with piri piri sauce. Spice it
+                      up with an add-on!
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Eggs Benedict</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>Two poached eggs on toast topped with Hollandaise</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Salmon Bagel</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>Salmon on sourdough bread with cream cheese and dill.</p>
+                  </td>
+                </tr>
+              </tbody>
             </table>
             <h3 class="menu_2">Sweet Breakkie</h3>
             <table class="menu-table">
-              <tr>
-                <td>Acai Bowl</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>
-                    Acai sorbet blended with banana, topped with cocount and
-                    homemade granola.
-                  </p>
-                </td>
-              </tr>
-              <tr>
-                <td>FluffyPancakes</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>
-                    Stack of three fluffy pancakes with fresh fruit covered in
-                    maple syrup.
-                  </p>
-                </td>
-              </tr>
-              <tr>
-                <td>Waffles (V)</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>Belgian waffles with fresh fruit and chocolate sauce</p>
-                </td>
-              </tr>
-              <tr>
-                <td>French Toast</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td colspan="2">
-                  <p>
-                    Two slices of buttery brioche bread with cinnamon suger and
-                    maple syrup.
-                  </p>
-                </td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Acai Bowl</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>
+                      Acai sorbet blended with banana, topped with cocount and
+                      homemade granola.
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>FluffyPancakes</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>
+                      Stack of three fluffy pancakes with fresh fruit covered in
+                      maple syrup.
+                    </p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Waffles (V)</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>Belgian waffles with fresh fruit and chocolate sauce</p>
+                  </td>
+                </tr>
+                <tr>
+                  <td>French Toast</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                    <p>
+                      Two slices of buttery brioche bread with cinnamon suger
+                      and maple syrup.
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
             </table>
           </div>
           <div>
             <h3 class="menu_2">Baked Goods</h3>
             <table class="menu-table">
-              <tr>
-                <td>Donut</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Cronut</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Croissant</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Cinnamon Roll</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">New York Croissant</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Cardamon Roll</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Gâteau Marcel</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Cake (V)</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Cheese Cake</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Donut</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Cronut</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Croissant</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Cinnamon Roll</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">New York Croissant</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Cardamon Roll</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Gâteau Marcel</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Cake (V)</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Cheese Cake</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+              </tbody>
             </table>
 
             <h3 class="menu_2">Add ons</h3>
             <table class="menu-table">
-              <tr>
-                <td>Salmon</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Egg of Choice</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Ice Cream Scoop</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Sauteed Spinach</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Sourdough Slice</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Tomatoes</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
-              <tr>
-                <td>Fresh Fruit</td>
-                <td>15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name pink">Cheese (V)</td>
-                <td class="menu-price pink">15 SEK</td>
-              </tr>
-              <tr>
-                <td class="menu-name yellow">Apple Slices</td>
-                <td class="menu-price yellow">15 SEK</td>
-              </tr>
+              <tbody>
+                <tr>
+                  <td>Salmon</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Egg of Choice</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Ice Cream Scoop</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Sauteed Spinach</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Sourdough Slice</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Tomatoes</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+                <tr>
+                  <td>Fresh Fruit</td>
+                  <td>15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name pink">Cheese (V)</td>
+                  <td class="menu-price pink">15 SEK</td>
+                </tr>
+                <tr>
+                  <td class="menu-name yellow">Apple Slices</td>
+                  <td class="menu-price yellow">15 SEK</td>
+                </tr>
+              </tbody>
             </table>
           </div>
         </div>

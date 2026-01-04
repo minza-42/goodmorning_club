@@ -72,7 +72,7 @@ p {
   font-size: 0.7rem;
 }
 .grub-section p {
-  font-family: "Fira Code", monospace !important;
+  font-family: "Fira Code", monospace;
   font-optical-sizing: auto;
   font-weight: 400;
   text-transform: none;
@@ -317,7 +317,7 @@ td:last-child {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 2rem;
-  padding: 4rem 2%;
+  padding: 2rem;
 }
 /*---------Grid Area Assignments---------*/
 
@@ -354,15 +354,24 @@ td:last-child {
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
+.sips-section h2 {
+  margin-top: 2rem;
+}
 .grub-section h3 {
     border-top: 3px solid $brown;
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
+.grub-section h2 {
+  margin-top: 2rem;
+}
 .news-section h3:first-of-type {
     border-top: 3px solid $pink;
     margin-top: 1.5rem;
     padding-top: 0.5rem;
+}
+.news-section h2 {
+  margin-top: 2rem;
 }
 .contact-title {
     border-bottom: 3px solid $yellow;
@@ -385,10 +394,8 @@ td:last-child {
     width: 100%;
     padding: 1.2em 0.8em 0.5em 0.8em;
     font-size: 1em;
-    border: 2px solid $blue;
     border-radius: 12px;
-    background: #dbeafe;
-    outline: none;
+    background: #8EA8DB;
     font-family: "Fira Code", monospace;
     transition: border-color 0.2s;
 }
@@ -400,7 +407,6 @@ td:last-child {
     position: absolute;
     left: 0.9em;
     top: 1.2em;
-    color: #888;
     font-size: 1em;
     pointer-events: none;
     background: #fff;
