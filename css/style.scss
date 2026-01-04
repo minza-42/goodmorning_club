@@ -429,6 +429,8 @@ td:last-child {
 
 /*---------Contact Form Styles---------*/
 $form-blue: #8EA8DB;
+$yellow: #FFB205; 
+$brown: #422B2B;  
 
 .contact-title {
     display: flex;
@@ -437,7 +439,7 @@ $form-blue: #8EA8DB;
     border-bottom: 2px solid $yellow;
     padding-bottom: 10px;
     margin-bottom: 40px;
-    position: relative;
+    font-family: "Bagel Fat One", system-ui;
 
     .contact-heart {
         height: 1.2em;
@@ -453,25 +455,77 @@ $form-blue: #8EA8DB;
     align-items: start;
 }
 
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 12px 15px;
-    margin-bottom: 1.5rem;
-    border: none;
-    border-radius: 10px;
-    background-color: $form-blue;
-    font-family: "Fira Code", monospace;
-    font-size: 1rem;
-    color: #333;
-    outline: none;
+.input-container {
+    display: flex;
+    flex-direction: column;
+}
 
-    &::placeholder {
-        color: #333;
+/* Floating Label Logic */
+.form-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+
+    input, textarea {
+        width: 100%;
+        /* Extra top padding to make room for the floating label */
+        padding: 25px 15px 10px; 
+        border: none;
+        border-radius: 10px;
+        background-color: $form-blue;
+        font-family: "Fira Code", monospace;
+        font-size: 1rem;
+        color: #000000;
+        outline: none;
+        display: block;
+
+        /* Trigger animation when input is focused or not empty */
+        &:focus + label,
+        &:not(:placeholder-shown) + label {
+            top: 5px;
+            font-size: 0.75rem;
+            color: #333;
+        }
+    }
+
+    label {
+        position: absolute;
+        left: 15px;
+        /* Initial position centered in the input */
+        top: 18px; 
+        font-family: "Fira Code", monospace;
+        font-size: 1rem;
+        color: #444;
+        /* Ensures clicking the text selects the input below */
+        pointer-events: none; 
+        /* Smooth transition for the floating effect */
+        transition: all 0.3s ease; 
     }
 }
 
-// Custom Radio Buttons
+/* Send Button Styling */
+.send-btn {
+    background-color: #2B6EDA;
+    color: white;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 12px;
+    font-family: "Fira Code", monospace;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    /* Aligns the button to the left side */
+    align-self: flex-start; 
+    margin-top: 5px;
+    transition: background 0.2s;
+
+    &:hover {
+        background-color: $yellow;
+        color: $brown;
+    }
+}
+
+/* Custom Radio Buttons Styling */
 .radio-group {
     display: flex;
     flex-direction: column;
@@ -485,14 +539,13 @@ $form-blue: #8EA8DB;
     cursor: pointer;
     font-family: "Fira Code", monospace;
     font-size: 1.1rem;
+    color: #000;
 
-    input {
-        display: none;
-    }
+    input { display: none; }
 
     .custom-radio {
-        width: 24px;
-        height: 24px;
+        width: 26px;
+        height: 26px;
         background-color: $form-blue;
         border-radius: 50%;
         margin-right: 15px;
@@ -500,59 +553,30 @@ $form-blue: #8EA8DB;
         position: relative;
     }
 
+    /* Shows a checkmark when the radio button is selected */
     input:checked + .custom-radio::after {
         content: '✓';
         position: absolute;
-        top: -5px;
-        left: 2px;
-        font-size: 20px;
+        top: -4px;
+        left: 3px;
+        font-size: 22px;
         color: #000;
     }
 }
 
-/* Extra input group for additional fields */
 .extra-input-group {
-    margin-bottom: 2rem;
-    label {
-        display: block;
-        color: $form-blue;
-        font-family: "Fira Code", monospace;
-        font-size: 0.8rem;
-        margin-bottom: 5px;
-    }
     .small-input {
-        width: 80%;
-        padding: 8px;
-        border: 1px solid $form-blue;
-        border-radius: 15px;
+        background-color: $form-blue;
+        border-radius: 20px;
+        padding: 20px 15px 8px;
     }
 }
 
-.send-btn {
-    background-color: #2B6EDA;
-    color: white;
-    border: none;
-    padding: 10px;
-    border-radius: 12px;
-    font-family: "Fira Code", monospace;
-    font-size: 1rem;
-    cursor: pointer;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    align-self: flex-end;
-
-    &:hover {
-        background-color: $yellow;
-        color: $brown;
-    }
-}
-
-/* Responsivitet */
 @media (max-width: 768px) {
     .contact-form {
         grid-template-columns: 1fr;
     }
 }
-
 /*---------Radio buttons styling--------*/
 .radio-group {
     display: flex;
