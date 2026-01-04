@@ -4,9 +4,8 @@ This is a front-end web project for a fictional breakfast cafe called "Good Morn
 
 ## 🚀 Final Result
 
-![Final Design](image.png)
-![Mobile View](image-2.png)
-![Form Details](image-3.png)
+![Final Design](image-2.png)
+![Final Design slide2](image-4.png)
 _Note: Screenshots above represent the final desktop and mobile implementation._
 
 ## 📋 Features & Requirements
