@@ -180,13 +180,13 @@ td:last-child {
     color: $pink;
 }
 .news-section h3 {
-    font-family: "Lilita One", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    margin-top: 1rem;
+        font-family: "Lilita One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        margin-top: 0rem;
 }
 .news-section h3+p {
-  margin-top: 1rem;
+    margin-top: 0rem;
 }
 /*---------YELLOW: Contact Title Specific Style---------*/
 .contact-title {
@@ -233,6 +233,25 @@ td:last-child {
         z-index: 1;
     }
     position: relative;
+}
+
+/*---------Meny----------*/
+.menu-icon {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 48px;
+    height: 48px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 2100;
+    padding: 0;
+    transition: 0.3s;
+    align-self: center;
 }
     
 .menu-icon-bar {
@@ -502,9 +521,16 @@ td:last-child {
 
 /*---------Section Title Margins---------*/
 .sips-section h2,
-.grub-section h2,
+.grub-section h2 {
+    margin-top: 4rem; /* Space below header */
+}
 .news-section h2 {
-  margin-top: 4rem; /* Space below header */
+    margin-top: 4rem;
+}
+
+.news-section {
+    /* Om News fortfarande är för lågt, lyft hela sektionen lite */
+    margin-top: 0;
 }
 
 /*---------Contact Form Styles---------*/
