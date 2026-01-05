@@ -88,11 +88,11 @@ The site transitions from a complex three-column desktop grid to a single-column
 
 The project was audited using Google Lighthouse to ensure high quality across all core web vitals.
 
-- **Performance:** 94
+- **Performance:** 98
 - **Accessibility:** 96
 - **Best Practices:** 96
 - **SEO:** 91
-  ![Lighthouse](image-3.png)
+  ![alt text](image-3.png)
 
 ## 🛠️ Tech Stack
 
