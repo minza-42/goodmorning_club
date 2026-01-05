@@ -1,3 +1,7 @@
+// Import SCSS
+import "../css/style.scss";
+
+// All funktionalitet från app.js
 document.addEventListener("DOMContentLoaded", function () {
   const menuBtn = document.getElementById("menuButton");
   const overlayMenu = document.getElementById("mainNav");
@@ -47,3 +51,4 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 });
+console.log("Main.js is loaded");
