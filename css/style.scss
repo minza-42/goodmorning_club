@@ -368,6 +368,25 @@ td:last-child {
   align-items: start;
   margin: 0 auto;
 }
+
+/*---------Flexbox Layout (Alternativ till grid)---------*/
+.menu-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+}
+.menu-section {
+    flex: 1 1 0;
+    margin: 0 1rem;
+    min-width: 220px;
+}
+
+// Använd .menu-container och .menu-section i HTML för att använda Flexbox istället för grid.
 .sips-section { grid-area: sips; }
 .grub-section { grid-area: grub; }
 .news-section { grid-area: news; }
