@@ -35,4 +35,15 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   // Initiera rätt ikon
   setMenuIcon(false);
+  // Förhindra submit om ingen radioknapp är vald
+  const form = document.querySelector(".contact-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      const checked = form.querySelector('input[name="category"]:checked');
+      if (!checked) {
+        e.preventDefault();
+        alert("You must select Sips, Grub or Other!");
+      }
+    });
+  }
 });
