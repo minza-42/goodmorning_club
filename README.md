@@ -101,7 +101,3 @@ The project was audited using Google Lighthouse to ensure high quality across al
 1. **Install dependencies:** `npm install`
 2. **Run development server:** `npm start`
 3. **Build for production:** `npm run build`
-
-```
-
-```
