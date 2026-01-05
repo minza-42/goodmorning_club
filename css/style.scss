@@ -67,6 +67,10 @@ h2, .sips-title, .grub-title, .news-title, .contact-title {
     font-weight: 400;
     font-style: normal;
 }
+.news-title {
+    color: $pink;
+    margin-bottom: -1.5rem; /* Adjust margin to reduce space below title */
+}
 h3 {
     font-family: "Oi", serif;
     font-weight: 400;
