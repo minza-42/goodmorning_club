@@ -230,14 +230,13 @@ td:last-child {
     &::before {
         content: "";
         position: absolute;
-        top: 0;
+        top: 1.5rem;
         bottom: 0;
         left: 50%;
         width: 2px;
         background: $blue;
         transform: translateX(-50%);
         z-index: 0;
-        border-radius: 1px;
     }
 
     > .sips-column {
@@ -454,21 +453,22 @@ td:last-child {
     position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1rem;
+    gap: 0rem;
     align-items: stretch;
     justify-content: center;
+    margin-top: -1.5rem;
+    padding-bottom: 1.5rem;
 
     &::before {
         content: "";
         position: absolute;
-        top: 0;
+        top: 1.5rem;
         bottom: 0;
         left: 50%;
         width: 2px;
         background: $blue;
         transform: translateX(-50%);
         z-index: 0;
-        border-radius: 1px;
     }
 
     > .sips-column {
@@ -486,7 +486,7 @@ td:last-child {
     position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2rem;
+    gap: 0rem;
     align-items: stretch;
     justify-content: center;
     margin-top: -1.5rem;
@@ -495,14 +495,13 @@ td:last-child {
     &::before {
         content: "";
         position: absolute;
-        top: 0;
+        top: 1.5rem;
         bottom: 0;
         left: 50%;
         width: 2px;
         background: $brown;
         transform: translateX(-50%);
         z-index: 0;
-        border-radius: 1px;
     }
 
     > div {
