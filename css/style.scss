@@ -67,10 +67,7 @@ h2, .sips-title, .grub-title, .news-title, .contact-title {
     font-weight: 400;
     font-style: normal;
 }
-.news-title {
-    color: $pink;
-    margin-bottom: -1.5rem; /* Adjust margin to reduce space below title */
-}
+
 h3 {
     font-family: "Oi", serif;
     font-weight: 400;
@@ -79,6 +76,7 @@ h3 {
     margin: 1rem 0 0.5rem;
 }
 
+/* Sips h3 colors */
 .coffee-section h3,
     .special-coffee-section h3,
     .iced-coffee-section h3,
@@ -86,6 +84,7 @@ h3 {
     .addons-section h3 {
         color: $blue;
 }
+
 p {
   font-family: "Fira Code", monospace;
   font-optical-sizing: auto;
@@ -95,6 +94,7 @@ p {
   font-size: 0.85rem;
   line-height: 1.5;
 }
+
 .grub-section p {
   font-family: "Fira Code", monospace;
   font-optical-sizing: auto;
@@ -105,65 +105,9 @@ p {
   margin: 0;
 }
 
-/*---------Footer Styles---------*/
-footer {
-    font-family: "Fira Code", monospace;
-    font-size: 1rem;
-    text-align: center;
-    margin-top: 1rem;
-    border-top: 4px solid $blue;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem;
-    gap: 2rem;
-    margin-bottom: 2rem;
-    flex-wrap: wrap;
-}
-.footer-center {
-  text-align: center;
-  line-height: 2.0; 
-}
-.footer-right {
-  text-align: right;
-} 
-.footer-arrow {
-  font-size: 1.7em;
-  font-weight: 300;
-  font-family: Arial, sans-serif;
-} 
-
-/*---------Menu Text Colors---------*/
-.menu-name.yellow { color: $yellow; }
-.menu-price.yellow { color: $yellow; }
-/*---------Pink Menu Text Colors---------*/
-.menu-name.pink { color: $pink;}
-.menu-price.pink { color: $pink; }
-
-/*---------Table Styles---------*/
-.menu-table {
-    width: 100%;
-    table-layout: fixed;
-}
-td {
-    font-family: "Lilita One", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    padding: 0.4em 0.5em;
-    font-size: 1rem;
-    border: 0 solid $blue;
-}
-td:first-child {
-    text-align: left;
-    white-space: normal;
-    overflow: visible;
-    text-overflow: clip;
-    word-break: break-word;
-    padding-right: 10px;
-}
-td:last-child {
-    text-align: right;
-    width: 90px;
+.news-title {
+    color: $pink;
+    margin-bottom: -1.5rem; /* Adjust margin to reduce space below title */
 }
 
 /*---------BLUE: Sips Title Specific Style---------*/
@@ -192,60 +136,51 @@ td:last-child {
     color: $pink;
 }
 .news-section h3 {
-        font-family: "Lilita One", sans-serif;
-        font-weight: 400;
-        font-style: normal;
-        margin-top: 0rem;
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    margin-top: 0rem;
+    font-size: 1rem;
 }
 .news-section h3+p {
     margin-top: 0rem;
 }
-/*---------YELLOW: Contact Title Specific Style---------*/
-.contact-title {
-    display: flex;
-    align-items: center;
-    color: $yellow;
-    border-bottom: 2px solid $yellow;
-    padding-bottom: 10px;
-    margin-bottom: 40px;
 
-    img {
-        height: 0.8em;
-        width: auto;
-        position: relative;
-        bottom: -30px;
-        flex-shrink: 0;
-    }
+/*---------Menu Text Colors---------*/
+.menu-name.yellow { color: $yellow; }
+.menu-price.yellow { color: $yellow; }
+.menu-name.pink { color: $pink;}
+.menu-price.pink { color: $pink; }
+
+/*---------Table Styles---------*/
+.menu-table {
+    width: 100%;
+    table-layout: fixed;
 }
-.sips-wrapper {
-    position: relative;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 0 2rem 1.5rem 2rem; /* Byt gap till padding för exakt linje */
-    align-items: stretch;
-    justify-content: center;
-    margin-top: -1.5rem;
-
-    &::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        bottom: 0;
-        left: 50%;
-        width: 2px;
-        background: $blue;
-        transform: translateX(-50%);
-        z-index: 0;
-    }
-
-    > .sips-column {
-        position: relative;
-        z-index: 1;
-    }
-    position: relative;
+td {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 0.4em 0.5em;
+    font-size: 1rem;
+    border: 0 solid $blue;
+}
+td:first-child {
+    text-align: left;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    word-break: break-word;
+    padding-right: 15px;
+    line-height: 1.2;
+}
+td:last-child {
+    text-align: right;
+    width: 90px;
 }
 
-/*---------Meny----------*/
+
+/*---------Menu----------*/
 .menu-icon {
     position: relative;
     display: flex;
@@ -258,7 +193,7 @@ td:last-child {
     background: none;
     border: none;
     cursor: pointer;
-    z-index: 2100;
+    z-index: 3000;
     padding: 0;
     transition: 0.3s;
     align-self: center;
@@ -373,7 +308,7 @@ td:last-child {
   width: 55px;
   height: 55px;
   position: relative;
-  top: -20px; /*--------Rasing coffee svg--------*/
+    top: -20px;
 }
 .svg-vcenter--footer {
   display: flex;
@@ -392,36 +327,15 @@ td:last-child {
 /*---------Main Grid Layout---------*/
 .main-grid {
     display: grid;
-    grid-template-columns: 1fr 1.5fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr; /* Three equal columns */
     grid-template-areas: 
         "sips grub news"
         "sips grub contact";
     column-gap: 1rem;
     align-items: start;
     padding: 0 2rem;
+    margin-top: 2rem;
 }
-
-/*---------Flexbox Menu Layout---------*/
-.menu-container {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    gap: 2rem;
-    width: 100%;
-    margin: 0 auto;
-    padding: 1rem 2rem;
-}
-.menu-section {
-    flex: 1 1 0;
-    margin: 0 1rem;
-    min-width: 220px;
-}
-
-.sips-section { grid-area: sips; }
-.grub-section { grid-area: grub; }
-.news-section { grid-area: news; }
-.contact-section { grid-area: contact; }
 
 /*---------Grid Area Assignments---------*/
 .sips-section {
@@ -439,20 +353,19 @@ td:last-child {
 .sips-section, 
 .grub-section, 
 .news-section {
-    margin-top: 0 !important;
-    padding-top: 0 !important;
+    margin-top: 0;
+    padding-top: 0;
 }
 
-/*---------Inner grids for sections---------*/
+/*---------Section Inner Grid Layout---------*/
 .sips-inner-grid {
     width: 100%;
 }
-/*---------Sips Wrapper Vertical Line---------*/
 .sips-wrapper {
     position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 0rem;
+    gap: 0rem; 
     align-items: stretch;
     justify-content: center;
     margin-top: -1.5rem;
@@ -464,7 +377,7 @@ td:last-child {
         top: 1.5rem;
         bottom: 0;
         left: 50%;
-        width: 2px;
+        width: 3px;
         background: $blue;
         transform: translateX(-50%);
         z-index: 0;
@@ -497,7 +410,7 @@ td:last-child {
         top: 1.5rem;
         bottom: 0;
         left: 50%;
-        width: 2px;
+        width: 3px;
         background: $brown;
         transform: translateX(-50%);
         z-index: 0;
@@ -507,6 +420,16 @@ td:last-child {
         position: relative;
         z-index: 1;
     }
+}
+.sips-column:first-child h3,
+.grub-wrapper > div:first-child h3 {
+    padding-right: 1.5rem;
+}
+
+/* Flytta rubrikerna i den högra kolumnen så de inte nuddar linjen */
+.sips-column:last-child h3,
+.grub-wrapper > div:last-child h3 {
+    padding-left: 1rem; /* Justera detta värde tills det ser bra ut */
 }
 
 .sips-inner-grid,
@@ -521,15 +444,11 @@ td:last-child {
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
-
-/* Grub streck */
 .grub-section h3 {
     border-top: 3px solid $brown;
     margin-top: 1.5rem;
     padding-top: 0.5rem;
 }
-
-/* News streck */
 .news-section h3:first-of-type {
     border-top: 3px solid $pink;
     margin-top: 1.5rem;
@@ -539,21 +458,17 @@ td:last-child {
 /*---------Section Title Margins---------*/
 .sips-section h2,
 .grub-section h2 {
-    margin-top: 4rem; /* Space below header */
+    margin-top: 4rem;
 }
 .news-section h2 {
     margin-top: 4rem;
 }
-
 .news-section {
-    /* Om News fortfarande är för lågt, lyft hela sektionen lite */
     margin-top: 0;
 }
 
 /*---------Contact Form Styles---------*/
 $form-blue: #8EA8DB;
-$yellow: #FFB205; 
-$brown: #422B2B;  
 
 .contact-title {
     display: flex;
@@ -562,7 +477,13 @@ $brown: #422B2B;
     border-bottom: 3px solid $yellow;
     padding-bottom: 10px;
     margin-bottom: 40px;
-
+    img {
+        height: 0.8em;
+        width: auto;
+        position: relative;
+        bottom: -30px;
+        flex-shrink: 0;
+    }
     .contact-heart {
         height: 1.2em;
         margin-left: 10px;
@@ -620,7 +541,8 @@ $brown: #422B2B;
         transition: all 0.3s ease-in-out; 
     }
 }
-/* Send Button Styling */
+
+/*---------Button Styling---------*/
 .send-btn {
     background-color: $blue;
     color: white;
@@ -641,7 +563,7 @@ $brown: #422B2B;
     }
 }
 
-/* Custom Radio Buttons Styling */
+/*---------Custom Radio Buttons Styling--------- */
 .radio-group {
     display: flex;
     flex-direction: column;
@@ -669,7 +591,7 @@ $brown: #422B2B;
         position: relative;
     }
 
-    /* Shows a checkmark when the radio button is selected */
+    /*---------Shows a checkmark when the radio button is selected---------*/
     input:checked + .custom-radio::after {
         content: '✓';
         position: absolute;
@@ -714,106 +636,166 @@ $brown: #422B2B;
     margin-right: 1em;
     vertical-align: middle;
 }
-.send-btn:hover {
-    background: $yellow;
-    color: $brown;
-}
 
-/*---------Responsive Design---------*/
-/*---------1. Tablet & Small Laptops (Max 1100px)---------*/
+/*---------Footer Styles---------*/
+footer {
+    font-family: "Fira Code", monospace;
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 1rem;
+    border-top: 4px solid $blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+.footer-center {
+  text-align: center;
+  line-height: 2.0; 
+}
+.footer-right {
+  text-align: right;
+} 
+.footer-arrow {
+  font-size: 1.7em;
+  font-weight: 300;
+  font-family: Arial, sans-serif;
+} 
+
+/* ============================================================
+   RESPONSIVE DESIGN (Desktop First)
+   ============================================================ */
+
+/* ---------- 1. Tablet & Small Laptops (Max 1100px) ---------- */
 @media (max-width: 1100px) {
-    .main-grid {
-        grid-template-columns: 1fr 1fr;
-        grid-template-areas: 
-            "sips grub"
-            "news contact";
-        gap: 2rem;
-        padding: 2rem;
-    }
+  .main-grid {
+    /* Switch to a 2-column layout for medium screens */
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "sips grub"
+      "news contact";
+    gap: 2rem;
+    padding: 2rem;
+  }
 
-    h1 {
-        /* Fluid typography: scales between 3rem and 5rem */
-        font-size: clamp(3rem, 8vw, 5rem);
-    }
+  h1 {
+    /* Scale down the main title fluidly */
+    font-size: clamp(3rem, 8vw, 5rem);
+  }
 }
 
-/*---------2. Tablets & Large Mobiles (Max 900px)---------*/
+/* ---------- 2. Tablets & Large Mobiles (Max 900px) ---------- */
 @media (max-width: 900px) {
-    .main-grid {
-        grid-template-columns: 1fr;
-        grid-template-areas: 
-            "sips"
-            "grub"
-            "news"
-            "contact";
-        gap: 3rem;
-    }
+  .main-grid {
+    /* Stack all sections into a single column */
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "sips"
+      "grub"
+      "news"
+      "contact";
+    gap: 3rem;
+  }
 
-    .sips-inner-grid, 
-    .grub-inner-grid {
-        grid-template-columns: 1fr;
+  /* IMPORTANT: Remove the vertical divider lines 
+     and reset the 2-column inner grids to 1 column 
+  */
+  .sips-wrapper, .grub-wrapper {
+    grid-template-columns: 1fr;
+    
+    &::before {
+      /* This removes the blue/brown vertical line that breaks the layout */
+      display: none; 
     }
+    
+    > div, > .sips-column {
+      /* Remove side padding since the divider is gone */
+      padding: 0;
+    }
+  }
 
-    h2 {
-        font-size: 3.5rem;
-        margin-top: 1.5rem;
-    }
+  h2 {
+    /* Adjust section titles for smaller width */
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+    margin-top: 2rem;
+  }
 }
 
-/*---------3. Mobile Optimized (Max 768px)---------*/
+/* ---------- 3. Mobile Layout & Fullscreen Menu (Max 768px) ---------- */
 @media (max-width: 768px) {
-    /* Stack form columns vertically */
-    .contact-form {
-        grid-template-columns: 1fr;
-    }
+  header {
+    height: 90px;
+    padding-inline: 1rem;
+    /* Ensure header and burger stay above all page content */
+    z-index: 3000; 
+  }
 
-    .radio-wrapper {
-        margin-top: 1.5rem;
-    }
+  body {
+    /* Adjust top padding to prevent content from hiding behind the header */
+    padding-top: 90px;
+  }
 
-    /* Adjust fixed header height for mobile if needed */
-    header {
-        height: 85px;
-        padding: 0 1rem;
-    }
+  /* Burger button needs to be on top of the overlay-menu 
+     so users can close it again.
+  */
+  #menuButton {
+    z-index: 3001; 
+    position: relative;
+  }
 
-    body {
-        padding-top: 85px;
-    }
+  /* Fullscreen overlay menu fix: 
+     Using 'dvh' (Dynamic Viewport Height) ensures the yellow 
+     background covers the screen properly on mobile browsers.
+  */
+  .overlay-menu {
+    position: fixed;
+    top: 0; 
+    left: 0;
+    width: 100vw;
+    height: 100dvh; 
+    z-index: 2500; 
+    padding-top: 100px; /* Space for links below the header */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
 
-    .overlay-menu {
-        top: 85px;
-        height: calc(100dvh - 85px);
-    }
+  /* Contact form stacked for touch users */
+  .contact-form {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .radio-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding: 3rem 1rem;
+  }
 }
 
-/*---------4. Small Mobile Styles (Max 600px)---------*/
-@media (max-width: 600px) {
-    h1 {
-        font-size: 2.8rem;
-    }
+/* ---------- 4. Small Devices ---------- */
+@media (max-width: 400px) {
+  h1 {
+    /* Prevent the logo from overlapping the menu button */
+    font-size: 1.8rem !important; 
+  }
 
-    .contact-form input,
-    .contact-form textarea {
-        font-size: 0.95rem;
-        padding: 1rem;
-    }
-
-    /* Increased hit area for touch devices */
-    .radio-group input[type="radio"] {
-        width: 1.4rem;
-        height: 1.4rem;
-    }
-
-    /* Stack footer elements vertically */
-    footer {
-        flex-direction: column;
-        text-align: center;
-        gap: 2rem;
-        padding: 2rem 1rem;
-    }
-
-    .footer-right, .footer-center {
-        text-align: center;
-    }
+  .menu-table td {
+    /* Tighten table spacing for narrow screens */
+    font-size: 0.85rem;
+    padding: 4px 0;
+  }
 }
