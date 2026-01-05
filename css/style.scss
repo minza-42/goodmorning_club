@@ -205,34 +205,36 @@ td:last-child {
         flex-shrink: 0;
     }
 }
-.news-date {
-  font-family: "Bagel Fat One", system-ui;
-  font-size: 1.1rem;
-  letter-spacing: 1px;
-  margin-top: 0.5em;
-  margin-bottom: 0.2em;
-  text-transform: uppercase;
-}
-
-/*---------Menu Icon Styles---------*/
-.menu-icon {
-    display: flex;
-    flex-direction: column;
+.sips-wrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
     justify-content: center;
-    align-items: center;
-    width: 48px;
-    height: auto;
-    min-height: 48px;
-    background: none;
-    border: none;
-    cursor: pointer;
-    gap: 6px;
-    margin-left: auto;
-    margin-top: 8px;
-    margin-bottom: 8px;
-    padding: 0;
+    margin-top: -1.5rem;
+    padding-bottom: 1.5rem;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 2px;
+        background: $blue;
+        transform: translateX(-50%);
+        z-index: 0;
+        border-radius: 1px;
+    }
+
+    > .sips-column {
+        position: relative;
+        z-index: 1;
+    }
     position: relative;
 }
+    
 .menu-icon-bar {
         display: block;
         width: 45px;
@@ -449,9 +451,11 @@ td:last-child {
     position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 1rem;
+    gap: 2rem;
     align-items: stretch;
     justify-content: center;
+    margin-top: -1.5rem;
+    padding-bottom: 1.5rem;
 
     &::before {
         content: "";
