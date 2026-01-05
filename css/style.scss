@@ -151,7 +151,7 @@ td:first-child {
 }
 td:last-child {
     text-align: right;
-    width: 80px;
+    width: 90px;
 }
 
 /*---------BLUE: Sips Title Specific Style---------*/
@@ -410,15 +410,66 @@ td:last-child {
 
 /*---------Inner grids for sections---------*/
 .sips-inner-grid {
+    width: 100%;
+}
+/*---------Sips Wrapper Vertical Line---------*/
+.sips-wrapper {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2rem;
-    min-height: auto;
+    gap: 1rem;
+    align-items: stretch;
+    justify-content: center;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 2px;
+        background: $blue;
+        transform: translateX(-50%);
+        z-index: 0;
+        border-radius: 1px;
+    }
+
+    > .sips-column {
+        position: relative;
+        z-index: 1;
+    }
 }
 .grub-inner-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 1.5rem;
+}
+/*---------Grub Wrapper Vertical Line---------*/
+.grub-wrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: stretch;
+    justify-content: center;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 2px;
+        background: $brown;
+        transform: translateX(-50%);
+        z-index: 0;
+        border-radius: 1px;
+    }
+
+    > div {
+        position: relative;
+        z-index: 1;
+    }
 }
 
 .sips-inner-grid,
