@@ -426,10 +426,9 @@ td:last-child {
     padding-right: 1.5rem;
 }
 
-/* Flytta rubrikerna i den högra kolumnen så de inte nuddar linjen */
 .sips-column:last-child h3,
 .grub-wrapper > div:last-child h3 {
-    padding-left: 1rem; /* Justera detta värde tills det ser bra ut */
+    padding-left: 1rem;
 }
 
 .sips-inner-grid,
@@ -554,8 +553,7 @@ $form-blue: #8EA8DB;
     font-weight: bold;
     cursor: pointer;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    align-self: flex-start; 
-    transition: background 0.2s;
+    align-self: flex-start;
 
     &:hover {
         background-color: $yellow;
@@ -700,25 +698,19 @@ footer {
     gap: 3rem;
   }
 
-  /* IMPORTANT: Remove the vertical divider lines 
-     and reset the 2-column inner grids to 1 column 
-  */
   .sips-wrapper, .grub-wrapper {
     grid-template-columns: 1fr;
     
     &::before {
-      /* This removes the blue/brown vertical line that breaks the layout */
       display: none; 
     }
     
     > div, > .sips-column {
-      /* Remove side padding since the divider is gone */
       padding: 0;
     }
   }
 
   h2 {
-    /* Adjust section titles for smaller width */
     font-size: clamp(2.5rem, 6vw, 3.5rem);
     margin-top: 2rem;
   }
@@ -729,27 +721,18 @@ footer {
   header {
     height: 90px;
     padding-inline: 1rem;
-    /* Ensure header and burger stay above all page content */
     z-index: 3000; 
   }
 
   body {
-    /* Adjust top padding to prevent content from hiding behind the header */
     padding-top: 90px;
   }
 
-  /* Burger button needs to be on top of the overlay-menu 
-     so users can close it again.
-  */
   #menuButton {
     z-index: 3001; 
     position: relative;
   }
 
-  /* Fullscreen overlay menu fix: 
-     Using 'dvh' (Dynamic Viewport Height) ensures the yellow 
-     background covers the screen properly on mobile browsers.
-  */
   .overlay-menu {
     position: fixed;
     top: 0; 
@@ -757,7 +740,7 @@ footer {
     width: 100vw;
     height: 100dvh; 
     z-index: 2500; 
-    padding-top: 100px; /* Space for links below the header */
+    padding-top: 100px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -766,7 +749,6 @@ footer {
     transition: opacity 0.3s ease;
   }
 
-  /* Contact form stacked for touch users */
   .contact-form {
     grid-template-columns: 1fr;
     gap: 1.5rem;
@@ -789,12 +771,10 @@ footer {
 /* ---------- 4. Small Devices ---------- */
 @media (max-width: 400px) {
   h1 {
-    /* Prevent the logo from overlapping the menu button */
     font-size: 1.8rem !important; 
   }
 
   .menu-table td {
-    /* Tighten table spacing for narrow screens */
     font-size: 0.85rem;
     padding: 4px 0;
   }

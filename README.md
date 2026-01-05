@@ -4,15 +4,15 @@ This is a front-end web project for a fictional breakfast cafe called "Good Morn
 
 ## 🚀 Final Result
 
-![Final Design](image-5.png)
-![Final Design-2](image-6.png)
-![Overlay Menu](image-7.png)
+![Final Design](image-1.png)
+![Final Design-2](image-2.png)
+![Overlay Menu](image-3.png)
 
 _Note: Screenshots above represent the final desktop and mobile implementation._
 
 ## 📋 Features & Requirements
 
-# 💎 SCSS (Advanced Grade Criteria)
+### 💎 SCSS (Advanced Grade Criteria)
 
 The project utilizes advanced SCSS features to manage a complex design system:
 
@@ -20,19 +20,52 @@ The project utilizes advanced SCSS features to manage a complex design system:
 - **Nesting & Parent Selectors:** Used for efficient targeting of pseudo-elements and state changes, such as form input focus states.
 - **Media Query Nesting:** Keeping responsive logic directly within component blocks for better maintainability.
 
-### 📐 Layout Strategy & Evolution
+### 📐 Layout Strategy, Grid & UI Fixes
 
-Finding the optimal structural balance for the menu sections was one of the most significant challenges in this project:
+#### 1. Structural Architecture (CSS Grid)
 
-- **The Grid Challenge:** I initially found building the entire menu structure using only CSS Grid to be quite difficult. My goal was to find the most correct and efficient structure, which led to several iterations.
-- **From Grid to Flexbox:** After technical discussions with peers and evaluating the content flow, I pivoted to a hybrid approach. While the high-level architecture remains on a **CSS Grid**, I utilized **Flexbox** within certain sub-containers to better manage dynamic content alignment and ensure the final implementation mirrored the high-fidelity design as closely as possible.
-- **The Zero-Gap Challenge:** A specific technical hurdle was maintaining a `gap: 0rem` on wrappers while using absolute-positioned dividers. To prevent text from touching these vertical lines, I implemented internal padding as a "safety zone," ensuring a clean visual result that honors the original design specifications.
+The layout is built on a robust CSS Grid system using `grid-template-areas` to define the high-level skeleton of the page.
+
+```scss
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-areas:
+    "sips grub news"
+    "sips grub contact";
+  column-gap: 1rem;
+}
+```
+
+#### 2. Hybrid Approach: Grid & Flexbox
+
+While the main architecture uses Grid, I pivoted to a hybrid approach using Flexbox within sub-containers. This provided superior control over dynamic content alignment, ensuring prices and titles aligned perfekt enligt designen.
+
+#### 3. Zero-Gap Challenge & UI Fix
+
+A specific challenge appeared in the **Sips** and **Grubs** sections: To maintain the exact design lines, `gap: 0rem` was used on `.sips-wrapper` and `.grub-wrapper`. However, this caused the section headers (`h3`) to sometimes overlap the decorative vertical lines (placed at `left: 50%` with `position: absolute` on pseudo-elements).
+
+**Solution:** Instead of increasing the grid gap, internal padding was added to the headers in the first and last columns. This created a "visual safety zone" without breaking the grid structure:
+
+```scss
+.sips-column:first-child h3,
+.grub-wrapper > div:first-child h3 {
+  padding-right: 1.5rem;
+}
+
+.sips-column:last-child h3,
+.grub-wrapper > div:last-child h3 {
+  padding-left: 1rem;
+}
+```
+
+This prevented overlap and kept the design pixel-perfect.
 
 ### ⌨️ Interactive Form (Floating Labels)
 
-A core technical requirement was the "Floating Label" animation in the contact section:
+A core requirement was the "Floating Label" animation in the contact section:
 
-- **Interaction:** When a user focuses on a field or enters text, the `<label>` smoothly transitions from a placeholder position to a smaller header above the input.
+- **Interaction:** When a user focuses on a field, the <label> transitions from a placeholder to a header above the input.
 - **Technique:** Achieved using `:focus` and `:not(:placeholder-shown)` pseudo-classes combined with the adjacent sibling selector (`+`).
 
 ### 📱 Responsive Design & Reflection
@@ -69,3 +102,7 @@ The project was audited using Google Lighthouse to ensure high quality across al
 1. **Install dependencies:** `npm install`
 2. **Run development server:** `npm start`
 3. **Build for production:** `npm run build`
+
+```
+
+```
