@@ -146,6 +146,20 @@ p {
     margin-top: 0.5em;
     margin-bottom: 1.5em;
 }
+.news-section {
+    grid-area: news;
+
+    p {
+        font-family: "Fira Code", monospace;
+        font-weight: 400;
+        font-size: 0.85rem;
+        line-height: 1.5;
+        max-width: 450px; /* Limit width for given design */
+        margin-left: 0;
+        margin-right: auto;
+        text-align: left;
+    }
+}
 
 /*---------Menu Text Colors---------*/
 .menu-name.yellow { color: $yellow; }
@@ -547,18 +561,22 @@ $form-blue: #8EA8DB;
     background-color: $blue;
     color: white;
     border: none;
-    padding: 12px 40px;
+    padding: 10px 15px;
     border-radius: 12px;
-    font-family: "Fira Code", monospace;
+    font-family: "Arial", sans-serif;
     font-size: 1rem;
-    font-weight: bold;
     cursor: pointer;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-    align-self: flex-start;
-
+    align-self: flex-end; /* Align button to the right */
     &:hover {
         background-color: $yellow;
         color: $brown;
+    }
+}
+@media (max-width: 768px) {
+    .send-btn {
+        width: 100%;   /* Button takes full width on mobile */
+        align-self: stretch;
     }
 }
 
@@ -668,28 +686,40 @@ footer {
    RESPONSIVE DESIGN (Desktop First)
    ============================================================ */
 
-/* ---------- 1. Tablet & Small Laptops (Max 1100px) ---------- */
+/* ---------- 1. Large Screens (Max 1100px) ---------- */
 @media (max-width: 1100px) {
   .main-grid {
-    /* Switch to a 2-column layout for medium screens */
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1.5fr 1.5fr 0.6fr;
     grid-template-areas:
       "sips grub"
       "news contact";
-    gap: 2rem;
-    padding: 2rem;
+    max-width: 1450px;
+    margin: 0 auto;
   }
 
   h1 {
-    /* Scale down the main title fluidly */
     font-size: clamp(3rem, 8vw, 5rem);
+  }
+  .news-section p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    .form-group input, 
+    .form-group textarea {
+      padding: 8px 12px;
+    }
   }
 }
 
-/* ---------- 2. Tablets & Large Mobiles (Max 900px) ---------- */
+
+/* ---------- 2. Medium Screens (Max 900px) ---------- */
 @media (max-width: 900px) {
   .main-grid {
-    /* Stack all sections into a single column */
     grid-template-columns: 1fr;
     grid-template-areas:
       "sips"
@@ -717,7 +747,7 @@ footer {
   }
 }
 
-/* ---------- 3. Mobile Layout & Fullscreen Menu (Max 768px) ---------- */
+/* ---------- 3. Small to Medium Devices (Max 768px) ---------- */
 @media (max-width: 768px) {
   header {
     height: 90px;
