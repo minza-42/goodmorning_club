@@ -5,10 +5,10 @@ This is a front-end web project for a fictional breakfast cafe called "Good Morn
 ## 🚀 Final Result
 
 ![Final Design](image.png)
-![Final Design-1](image-1.png)
+![Contact animation](image-1.png)
 ![Overlay Menu](image-2.png)
 
-_Note: Screenshots above represent the final desktop and mobile implementation._
+_Note: Screenshots above represent the final desktop on a 2560x 1440 screen._
 
 ## 📋 Features & Requirements
 
@@ -75,8 +75,8 @@ The site transitions from a complex three-column desktop grid to a single-column
 - **Breakpoint Logic:** At 900px, the grid stacks and vertical decorative lines are removed (`display: none`) to ensure readability on narrow screens.
 - **Mobile Navigation:** A full-screen overlay menu uses `height: 100dvh` (Dynamic Viewport Height) to ensure the yellow background covers the entire screen properly on mobile browsers.
 
-  ![Responsive Design](image-4.png)
-  ![Responsive Design-2](image-5.png)
+![Responsive Design](image-3.png)
+![Responsive Design](image-4.png)
 
 ### ♿ Accessibility & Semantics
 
@@ -88,11 +88,11 @@ The site transitions from a complex three-column desktop grid to a single-column
 
 The project was audited using Google Lighthouse to ensure high quality across all core web vitals.
 
-- **Performance:** 98
+- **Performance:** 93
 - **Accessibility:** 96
 - **Best Practices:** 96
-- **SEO:** 91
-  ![alt text](image-3.png)
+- **SEO:** 92
+  ![Lighthouse Report](image-5.png)
 
 ## 🛠️ Tech Stack
 
