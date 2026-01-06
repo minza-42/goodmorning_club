@@ -19,6 +19,7 @@ The project utilizes advanced SCSS features to manage a complex design system:
 - **Variables:** Centralized management of the brand color palette ($blue, $pink, $yellow, $brown).
 - **Nesting & Parent Selectors:** Used for efficient targeting of pseudo-elements and state changes, such as form input focus states.
 - **Media Query Nesting:** Keeping responsive logic directly within component blocks for better maintainability.
+- **Code Organization & Maintainability:** SCSS structure and nesting help keep styles DRY, organized, and easy to update for future design changes.
 
 ### 📐 Layout Strategy, Grid & UI Fixes
 
@@ -68,12 +69,14 @@ A core requirement was the "Floating Label" animation in the contact section:
 - **Interaction:** When a user focuses on a field, the <label> transitions from a placeholder to a header above the input.
 - **Technique:** Achieved using `:focus` and `:not(:placeholder-shown)` pseudo-classes combined with the adjacent sibling selector (`+`).
 
-### 📱 Responsive Design & Reflection
+### 📱 Responsive Design – Reflection & Current State
 
-The site transitions from a complex three-column desktop grid to a single-column mobile layout:
+I have made the site as responsive as possible at this stage, but I am not fully satisfied with the mobile layout yet.
 
-- **Breakpoint Logic:** At 900px, the grid stacks and vertical decorative lines are removed (`display: none`) to ensure readability on narrow screens.
-- **Mobile Navigation:** A full-screen overlay menu uses `height: 100dvh` (Dynamic Viewport Height) to ensure the yellow background covers the entire screen properly on mobile browsers.
+- **Mobile view (375 × 667):** The layout looks unbalanced and visually awkward on smaller screens. The overlay menu does not fully cover the screen, which affects both usability and overall appearance.
+- **Tablet and larger screens (768 × 1024 and up):** The design works noticeably better on larger viewports. The layout feels more stable, and the overlay menu behaves as expected, covering the screen correctly and improving the user experience.
+
+This highlights areas for further improvement, especially regarding mobile-specific layout adjustments and full-screen menu behavior.
 
 ![Responsive Design](image-3.png)
 ![Responsive Design](image-4.png)
@@ -99,6 +102,10 @@ The project was audited using Google Lighthouse to ensure high quality across al
 - **HTML5:** Semantic structure.
 - **SCSS (Sass):** Advanced styling logic.
 - **Webpack:** Bundling, SCSS compilation, and local development server.
+- **JavaScript** Handles interactive features such as the responsive overlay menu, floating label animation in the contact form, and form validation to ensure a category is selected before submission.
+- **Node.js & npm:** Build tools and dependency management.
+- **Sass Loader / CSS Loader:** SCSS and CSS processing in Webpack.
+- **VS Code:** Development environment
 
 ## ⚙️ Development
 
