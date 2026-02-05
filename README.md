@@ -1,114 +1,64 @@
 # Good Morning Club - Breakfast & Coffee
 
-This is a front-end web project for a fictional breakfast cafe called "Good Morning Club". The primary objective was to translate a high-fidelity desktop design into a functional, semantic, and responsive website while strictly adhering to provided design specifications.
+This project is a responsive breakfast and coffee menu website built as a school assignment. The design was provided as part of the assignment brief. The site is built with HTML, SCSS/CSS, and JavaScript, and features a modern, mobile-friendly layout with a custom overlay menu, styled menu lists, and a contact form.
 
-## 🚀 Final Result
+## Features
 
-![Final Design](image.png)
-![Contact animation](image-1.png)
-![Overlay Menu](image-2.png)
+- Responsive design for desktop and mobile
+- Overlay navigation menu
+- Menu sections for drinks (Sips), food (Grub), and news
+- Custom fonts and color scheme
+- Contact form with styled inputs
 
-_Note: Screenshots above represent the final desktop on a 2560x 1440 screen._
+## Getting Started
 
-## 📋 Features & Requirements
+Open `index.html` in your browser to view the site. All styles are in the `css/` folder and images in the `img/` folder.
 
-### 💎 SCSS (Advanced Grade Criteria)
+---
 
-The project utilizes advanced SCSS features to manage a complex design system:
+## Final Result
 
-- **Variables:** Centralized management of the brand color palette ($blue, $pink, $yellow, $brown).
-- **Nesting & Parent Selectors:** Used for efficient targeting of pseudo-elements and state changes, such as form input focus states.
-- **Media Query Nesting:** Keeping responsive logic directly within component blocks for better maintainability.
-- **Code Organization & Maintainability:** SCSS structure and nesting help keep styles DRY, organized, and easy to update for future design changes.
+![Finished design](image.png)
+![Finished design-2](image-1.png)
+_Note: Screenshots above represent the final desktop view on a 2560x1440 screen, zoomed out to 80% to capture the full design in one image._
 
-### 📐 Layout Strategy, Grid & UI Fixes
+## The Given Design
 
-#### 1. Structural Architecture (CSS Grid)
+Below is the original design mockup provided for this assignment:
 
-The layout is built on a robust CSS Grid system using `grid-template-areas` to define the high-level skeleton of the page.
+![Given design](image-2.png)
+![Given design-2](image-3.png)
 
-```scss
-.main-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  grid-template-areas:
-    "sips grub news"
-    "sips grub contact";
-  column-gap: 1rem;
-}
-```
+## Responsiveness
 
-#### 2. Hybrid Approach: Grid & Flexbox
+Responsiveness is achieved using:
 
-While the main architecture uses Grid, I pivoted to a hybrid approach using Flexbox within sub-containers. This provided superior control over dynamic content alignment, ensuring prices and titles aligned perfekt enligt designen.
+- Flexbox and CSS Grid for layout
+- Media queries to adapt the design for different screen sizes
+- Use of rem and percentage units for flexible sizing
+- The menu transforms into an overlay on mobile and is optimized for touch
 
-#### 3. Zero-Gap Challenge & UI Fix
+> **Note:** Responsive design is very challenging for this project. It does not look great on mobile or iPad yet, but this is a work in progress.
 
-A specific challenge appeared in the **Sips** and **Grubs** sections: To maintain the exact design lines, `gap: 0rem` was used on `.sips-wrapper` and `.grub-wrapper`. However, this caused the section headers (`h3`) to sometimes overlap the decorative vertical lines (placed at `left: 50%` with `position: absolute` on pseudo-elements).
+## Lighthouse Report (Jan 2026)
 
-**Solution:** Instead of increasing the grid gap, internal padding was added to the headers in the first and last columns. This created a "visual safety zone" without breaking the grid structure:
+After optimizing images, CSS, and JavaScript, the site achieved the following Lighthouse results:
 
-```scss
-.sips-column:first-child h3,
-.grub-wrapper > div:first-child h3 {
-  padding-right: 1.5rem;
-}
+| Category       | Score |
+| -------------- | ----- |
+| Performance    | 92    |
+| Accessibility  | 94    |
+| Best Practices | 96    |
+| SEO            | 91    |
 
-.sips-column:last-child h3,
-.grub-wrapper > div:last-child h3 {
-  padding-left: 1rem;
-}
-```
+**Performance Metrics:**
 
-This prevented overlap and kept the design pixel-perfect.
+- First Contentful Paint: 0.7s
+- Largest Contentful Paint: 1.5s
+- Total Blocking Time: 0ms
+- Speed Index: 0.7s
+- Cumulative Layout Shift: 0.118
 
-### ⌨️ Interactive Form (Floating Labels)
+![Lighthouse report](image-4.png)
 
-A core requirement was the "Floating Label" animation in the contact section:
-
-- **Interaction:** When a user focuses on a field, the <label> transitions from a placeholder to a header above the input.
-- **Technique:** Achieved using `:focus` and `:not(:placeholder-shown)` pseudo-classes combined with the adjacent sibling selector (`+`).
-
-### 📱 Responsive Design – Reflection & Current State
-
-I have made the site as responsive as possible at this stage, but I am not fully satisfied with the mobile layout yet.
-
-- **Mobile view (375 × 667):** The layout looks unbalanced and visually awkward on smaller screens. The overlay menu does not fully cover the screen, which affects both usability and overall appearance.
-- **Tablet and larger screens (768 × 1024 and up):** The design works noticeably better on larger viewports. The layout feels more stable, and the overlay menu behaves as expected, covering the screen correctly and improving the user experience.
-
-This highlights areas for further improvement, especially regarding mobile-specific layout adjustments and full-screen menu behavior.
-
-![Responsive Design](image-3.png)
-![Responsive Design](image-4.png)
-
-### ♿ Accessibility & Semantics
-
-- **Semantic Tags:** Used `<header>`, `<main>`, `<section>`, and `<footer>` for a logical document flow.
-- **A11y Mapping:** Every input is strictly linked to its corresponding `<label>` via `id` and `for` attributes.
-- **Custom UI:** Accessible custom radio buttons were styled using a "hidden-input" technique to maintain keyboard navigability.
-
-## 📊 Lighthouse Report
-
-The project was audited using Google Lighthouse to ensure high quality across all core web vitals.
-
-- **Performance:** 93
-- **Accessibility:** 96
-- **Best Practices:** 96
-- **SEO:** 92
-  ![Lighthouse Report](image-5.png)
-
-## 🛠️ Tech Stack
-
-- **HTML5:** Semantic structure.
-- **SCSS (Sass):** Advanced styling logic.
-- **Webpack:** Bundling, SCSS compilation, and local development server.
-- **JavaScript** Handles interactive features such as the responsive overlay menu, floating label animation in the contact form, and form validation to ensure a category is selected before submission.
-- **Node.js & npm:** Build tools and dependency management.
-- **Sass Loader / CSS Loader:** SCSS and CSS processing in Webpack.
-- **VS Code:** Development environment
-
-## ⚙️ Development
-
-1. **Install dependencies:** `npm install`
-2. **Run development server:** `npm start`
-3. **Build for production:** `npm run build`
+---

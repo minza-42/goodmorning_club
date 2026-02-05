@@ -1,49 +1,45 @@
-document.addEventListener("DOMContentLoaded", function () {
-  const menuBtn = document.getElementById("menuButton");
-  const overlayMenu = document.getElementById("mainNav");
-  const menuBars = menuBtn.querySelectorAll(".menu-icon-bar");
-  const menuX = menuBtn.querySelector(".menu-x");
+// Toggle overlay menu on menu button click
+const menuButton = document.getElementById("menuButton");
+const overlayMenu = document.getElementById("mainNav");
 
-  function setMenuIcon(open) {
-    if (open) {
-      menuBars.forEach((bar) => (bar.style.display = "none"));
-      menuX.style.display = "flex";
-    } else {
-      menuBars.forEach((bar) => (bar.style.display = "block"));
-      menuX.style.display = "none";
-    }
-  }
+const menuX = menuButton.querySelector(".menu-x");
+const menuBars = menuButton.querySelectorAll(".menu-icon-bar");
 
-  menuBtn.addEventListener("click", () => {
-    const isOpen = overlayMenu.classList.toggle("open");
-    setMenuIcon(isOpen);
-  });
+menuButton.addEventListener("click", function () {
+  overlayMenu.classList.toggle("open");
+  // Toggle aria-expanded for accessibility
+  const expanded = menuButton.getAttribute("aria-expanded") === "true";
+  menuButton.setAttribute("aria-expanded", !expanded);
 
-  overlayMenu.addEventListener("click", (e) => {
-    if (e.target === overlayMenu) {
-      overlayMenu.classList.remove("open");
-      setMenuIcon(false);
-    }
-  });
-
-  // Stäng meny med Escape
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && overlayMenu.classList.contains("open")) {
-      overlayMenu.classList.remove("open");
-      setMenuIcon(false);
-    }
-  });
-  // Initiera rätt ikon
-  setMenuIcon(false);
-  // Förhindra submit om ingen radioknapp är vald
-  const form = document.querySelector(".contact-form");
-  if (form) {
-    form.addEventListener("submit", function (e) {
-      const checked = form.querySelector('input[name="category"]:checked');
-      if (!checked) {
-        e.preventDefault();
-        alert("You must select Sips, Grub or Other!");
-      }
-    });
+  // Toggle menu-x and hamburger bars
+  if (overlayMenu.classList.contains("open")) {
+    menuX.style.display = "flex";
+    menuBars.forEach((bar) => (bar.style.display = "none"));
+  } else {
+    menuX.style.display = "none";
+    menuBars.forEach((bar) => (bar.style.display = "block"));
   }
 });
+
+// Optional: Close menu when clicking outside or pressing Escape
+window.addEventListener("keydown", function (e) {
+  if (e.key === "Escape" && overlayMenu.classList.contains("open")) {
+    overlayMenu.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", false);
+    // Reset menu-x and hamburger bars
+    menuX.style.display = "none";
+    menuBars.forEach((bar) => (bar.style.display = "block"));
+  }
+});
+
+// Prevent submit if no radio button is selected
+const form = document.querySelector(".contact-form");
+if (form) {
+  form.addEventListener("submit", function (e) {
+    const checked = form.querySelector('input[name="category"]:checked');
+    if (!checked) {
+      e.preventDefault();
+      alert("You must select Sips, Grub or Other!");
+    }
+  });
+}
